@@ -1,4 +1,4 @@
 Welcome to the CS175Fall2016iOS wiki!
 
 
-[Flipped Classroom - TableView Reminders]
+[Flipped Classroom - reminders](Reminders)s]
