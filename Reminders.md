@@ -29,6 +29,7 @@ That's it. Now when you tap the entries in the master, you should see the detail
 ## Creating a new entry
 
 Here are the high level steps. The rest is left as an exercise to you
+
 1. Add a NewViewController in your storyboard.
 2. Add a Right bar button on the Master navigation bar. 
 3. Create a modal segue from this button to the new View Controller.
